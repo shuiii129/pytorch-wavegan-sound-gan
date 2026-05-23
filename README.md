@@ -1,6 +1,9 @@
 # WaveGAN Audio Synthesizer
 
 A WaveGAN Audio Synthesizer implemented in PyTorch to generate 1-second raw 1D audio waveforms (16,384 samples at 16kHz).
+---
+## Dataset for Training 
+https://drive.google.com/drive/folders/1OMo7wokyRe9hv1Kr7ldjhTAq1k1efzKz?usp=sharing
 
 ## Architecture
 
